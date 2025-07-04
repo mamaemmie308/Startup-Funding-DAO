@@ -9,6 +9,11 @@ requirements = []
 path = 'contracts/Startup-Funding-DAO.clar'
 clarity_version = 3
 epoch = 3.1
+
+[contracts.Milestone-System]
+path = 'contracts/Milestone-System.clar'
+clarity_version = 3
+epoch = 3.1
 [repl.analysis]
 passes = ['check_checker']
 
