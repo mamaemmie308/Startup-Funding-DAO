@@ -1,0 +1,32 @@
+[project]
+name = 'Startup-Funding-DAO'
+description = ''
+authors = []
+telemetry = true
+cache_dir = '.\.cache'
+requirements = []
+[contracts.Startup-Funding-DAO]
+path = 'contracts/Startup-Funding-DAO.clar'
+clarity_version = 3
+epoch = 3.1
+
+[contracts.Milestone-System]
+path = 'contracts/Milestone-System.clar'
+clarity_version = 3
+epoch = 3.1
+[contracts.Performance-Tracker]
+path = 'contracts/Performance-Tracker.clar'
+clarity_version = 3
+epoch = 3.1
+[repl.analysis]
+passes = ['check_checker']
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
+
+[repl.remote_data]
+enabled = false
+api_url = 'https://api.hiro.so'
